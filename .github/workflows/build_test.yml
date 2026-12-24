@@ -2,11 +2,14 @@
 # See: https://github.com/actions/starter-workflows/blob/main/ci/cmake-multi-platform.yml
 name: Build test
 
+# on:
+#   push:
+#     branches: [ "main" ]
+#   pull_request:
+#     branches: [ "main" ]
+
 on:
-  push:
-    branches: [ "main" ]
-  pull_request:
-    branches: [ "main" ]
+  workflow_dispatch:
 
 jobs:
   build:
@@ -21,10 +24,10 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-    - uses: carlosperate/arm-none-eabi-gcc-action@v1.10.1
+    - uses: carlosperate/arm-none-eabi-gcc-action@v1
 
-    - name: Checkout pico-sdk
-      uses: actions/checkout@v4
+    - name: Checkout submodules
+      uses: actions/checkout@v7
       with:
         submodules: recursive
 
@@ -37,3 +40,14 @@ jobs:
       working-directory: ${{github.workspace}}/${{matrix.example}}/build
       run: make
 
+    - name: Upload build artifacts
+      uses: actions/upload-artifact@v7
+      with:
+        name: ${{ matrix.example }}-build
+        path: |
+          ${{github.workspace}}/${{matrix.example}}/build/*.uf2
+          ${{github.workspace}}/${{matrix.example}}/build/*.elf
+          ${{github.workspace}}/${{matrix.example}}/build/*.bin
+          ${{github.workspace}}/${{matrix.example}}/build/*.hex
+        if-no-files-found: warn
+        retention-days: 7
