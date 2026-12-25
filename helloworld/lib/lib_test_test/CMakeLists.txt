@@ -6,4 +6,8 @@ set(OUTPUT_STATIC_LIB ${LIB_NAME})
 
 add_library(${OUTPUT_STATIC_LIB} ${LIB_NAME}.cpp)
 
+target_include_directories(${OUTPUT_STATIC_LIB} PUBLIC 
+  ${CMAKE_CURRENT_SOURCE_DIR}
+)
+
 message(STATUS "building lib \"${LIB_NAME}\" completed!")

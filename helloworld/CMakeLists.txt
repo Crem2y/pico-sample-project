@@ -52,6 +52,7 @@ include_directories(
 target_link_libraries(${PROJECT_NAME}
     pico_stdlib
     pico_bootsel_via_double_reset # Double tap reset into bootrom
+    lib
 )
 
 pico_set_program_version(${PROJECT_NAME}
