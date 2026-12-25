@@ -31,7 +31,7 @@ else()
 endif()
 include(pico_sdk_import.cmake)
 
-project(blink_w C CXX ASM)
+project(helloworld C CXX ASM)
 
 # clock setup. if changed, you must (re)configure the cmake.
 #add_compile_definitions(SYS_CLK_MHZ=200) # set clock to 200MHz (RP2040 maximum clock)

@@ -50,6 +50,8 @@ include_directories(
     ./pio # for pio code
 )
 
+pico_generate_pio_header(${PROJECT_NAME} ${CMAKE_CURRENT_SOURCE_DIR}/pio/blink.pio)
+
 target_link_libraries(${PROJECT_NAME}
     pico_stdlib
     pico_bootsel_via_double_reset # Double tap reset into bootrom
