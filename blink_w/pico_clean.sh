@@ -2,6 +2,6 @@
 
 echo "Cleaning..."
 
-rm -rf ./build
+cmake --build build --target clean
 
 echo "Cleaning Complete!"

@@ -2,9 +2,7 @@
 
 echo "Building..."
 
-mkdir build; cd build &&
-
-cmake .. &&
-make -j$(nproc) &&
+cmake -S . -B build &&
+cmake --build build -j$(nproc) &&
 
 echo "Building Complete!"
