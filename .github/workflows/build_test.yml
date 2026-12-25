@@ -32,13 +32,10 @@ jobs:
         submodules: recursive
 
     - name: Configure CMake
-      run: mkdir ${{github.workspace}}/${{matrix.example}}/build ;
-           cd ${{github.workspace}}/${{matrix.example}}/build &&
-           cmake ..
+      run: cmake -S "${{ matrix.example }}" -B "${{ matrix.example }}/build"
 
     - name: Build
-      working-directory: ${{github.workspace}}/${{matrix.example}}/build
-      run: make
+      run: cmake --build "${{ matrix.example }}/build"
 
     - name: Upload build artifacts
       uses: actions/upload-artifact@v7
