@@ -34,8 +34,8 @@ include(pico_sdk_import.cmake)
 project(helloworld C CXX ASM)
 
 # clock setup. if changed, you must (re)configure the cmake.
-#add_compile_definitions(SYS_CLK_MHZ=200) # set clock to 200MHz (RP2040 maximum clock)
-add_compile_definitions(SYS_CLK_MHZ=150) # set clock to 150MHz (RP2350 default clock)
+add_compile_definitions(SYS_CLK_MHZ=200) # set clock to 200MHz (RP2040 maximum clock)
+#add_compile_definitions(SYS_CLK_MHZ=150) # set clock to 150MHz (RP2350 default clock)
 
 pico_sdk_init()
 
