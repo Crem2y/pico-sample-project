@@ -1,7 +1,20 @@
 #include <stdio.h>
 #include <pico/stdlib.h>
+#include "pico/binary_info.h"
 #include "main.hpp"
 #include "hw_def.h"
+
+bi_decl(bi_1pin_with_name(PIN_LOG_TX, "Log TX"));
+bi_decl(bi_1pin_with_name(PIN_LOG_RX, "Log RX"));
+bi_decl(bi_1pin_with_name(PIN_SDIO_CLK, "SDIO CLK"));
+bi_decl(bi_1pin_with_name(PIN_SDIO_CMD, "SDIO CMD"));
+bi_decl(bi_1pin_with_name(PIN_SDIO_D0, "SDIO D0"));
+bi_decl(bi_1pin_with_name(PIN_SDIO_D1, "SDIO D1"));
+bi_decl(bi_1pin_with_name(PIN_SDIO_D2, "SDIO D2"));
+bi_decl(bi_1pin_with_name(PIN_SDIO_D3, "SDIO D3"));
+bi_decl(bi_1pin_with_name(PIN_PSRAM_CS, "PSRAM Chip Select"));
+bi_decl(bi_1pin_with_name(PIN_SD_DET, "SD Detect"));
+bi_decl(bi_1pin_with_name(PIN_BUILTIN_LED, "Built-in LED"));
 
 int main()
 {
