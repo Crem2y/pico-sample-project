@@ -26,7 +26,7 @@ sudo apt install cmake python3 build-essential gcc-arm-none-eabi libnewlib-arm-n
 ```
 2. Clone this repository with submodules:
 ```bash
-git clone --recurse-submodules https://github.com/Crem2y/pico-console-v2.git
+git clone --recurse-submodules https://github.com/Crem2y/pico-sample-project.git
 ```
 3. Launch the build script:
 ```bash
