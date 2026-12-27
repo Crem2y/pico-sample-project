@@ -21,6 +21,7 @@ jobs:
             - 'blink_w'
             - 'helloworld'
             - 'pio_test'
+            - 'rp2350a_main_board'
     runs-on: ubuntu-latest
 
     steps:

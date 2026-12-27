@@ -2,12 +2,11 @@
 
 [![Build test](https://github.com/Crem2y/pico-sample-project/actions/workflows/build_test.yml/badge.svg)](https://github.com/Crem2y/pico-sample-project/actions/workflows/build_test.yml)
 
-A simple sample project for RP2 Series. (RP2040 & RP2350)
+A simple sample projects for RP2 Series. (RP2040 & RP2350)
 
 ## Sample Projects
 ### helloworld
 - This project provides a structure to add libraries.
-- It leaves only the folder without any libraries, so it's ideal as a base for simple projects.
 
 ### blink\_w
 - This project is for the Pico W board. The built-in LED is attached to the wireless module, not the RP2040, so it’s made separately for this case.
@@ -17,6 +16,9 @@ A simple sample project for RP2 Series. (RP2040 & RP2350)
 
 ### pio\_test
 - PIO functionality requires assembling the `.pio` file, so I added it with a few changes to `CMakeLists.txt`.
+
+### rp2350a\_main\_board
+- A minimal project for [RP2350A Main Board](https://github.com/Crem2y/rp2350a_main_board)
 
 ## How to build & upload firmware
 
@@ -48,5 +50,5 @@ git clone --recurse-submodules https://github.com/Crem2y/pico-sample-project.git
 ---
 
 ## License
-- This project is licensed under the MIT License.  
+- This project is licensed under the MIT License.
 - See [LICENSE](./LICENSE) for details.
